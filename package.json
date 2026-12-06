@@ -28,7 +28,7 @@
     "icons": "tsx scripts/make-icons.ts"
   },
   "dependencies": {
-    "@anthropic-ai/sdk": "0.134.0",
+    "@anthropic-ai/sdk": "0.137.0",
     "@google/genai": "2.29.1",
     "@typesafe-ai/sdk": "0.7.0",
     "electron-updater": "6.8.11",
