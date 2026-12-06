@@ -29,7 +29,7 @@
   },
   "dependencies": {
     "@anthropic-ai/sdk": "0.137.0",
-    "@google/genai": "2.29.1",
+    "@google/genai": "2.32.0",
     "@typesafe-ai/sdk": "0.7.0",
     "electron-updater": "6.8.11",
     "kahoot.js-latest": "^1.0.9",
