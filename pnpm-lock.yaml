@@ -243,8 +243,8 @@ importers:
         specifier: ^4.1.1
         version: 4.1.1(prettier@3.9.10)(svelte@5.57.2(@typescript-eslint/types@8.71.2))
       shadcn-svelte:
-        specifier: 1.7.0
-        version: 1.7.0(svelte@5.57.2(@typescript-eslint/types@8.71.2))
+        specifier: 1.8.2
+        version: 1.8.2(svelte@5.57.2(@typescript-eslint/types@8.71.2))
       svelte:
         specifier: 5.57.2
         version: 5.57.2(@typescript-eslint/types@8.71.2)
@@ -3539,8 +3539,8 @@ packages:
     resolution: {integrity: sha512-8I8TjW5KMOKsZQTvoxjuSIa7foAwPWGOts+6o7sgjz41/qMD9VQHEDxi6PBvK2l0MXUmqZyNpUK+T2tQaaElvw==}
     engines: {node: '>=10'}
 
-  shadcn-svelte@1.7.0:
-    resolution: {integrity: sha512-AK3ZsYOL8PN/RxcEBCHGvQj2TrLfaaBsbw0QohyEb3nn/yPNDRC/+9iSjnTp/uKEe+tAi0tBxB/Yhzno0N7EEg==}
+  shadcn-svelte@1.8.2:
+    resolution: {integrity: sha512-1f0NzXPHMBFgE8kXrlwnNNfDAEBtAbhFCicE5MG13MeLq6CAn7LKFelGvOAcSUGBTEyOpvGgjmknhi32wjr0Hg==}
     hasBin: true
     peerDependencies:
       svelte: ^5.0.0
@@ -7651,12 +7651,12 @@ snapshots:
       type-fest: 0.13.1
     optional: true
 
-  shadcn-svelte@1.7.0(svelte@5.57.2(@typescript-eslint/types@8.71.2)):
+  shadcn-svelte@1.8.2(svelte@5.57.2(@typescript-eslint/types@8.71.2)):
     dependencies:
       cn: 0.3.3
       commander: 14.0.3
       node-fetch-native: 1.6.7
-      postcss: 8.5.30
+      postcss: 8.5.34
       svelte: 5.57.2(@typescript-eslint/types@8.71.2)
 
   sharp@0.35.6(@types/node@26.6.11):
