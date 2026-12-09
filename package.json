@@ -10,7 +10,7 @@
   "type": "module",
   "main": "./out/main/index.js",
   "license": "MIT",
-  "packageManager": "pnpm@12.11.2",
+  "packageManager": "pnpm@12.28.0",
   "scripts": {
     "dev": "tsx scripts/electron-vite.ts dev",
     "build": "electron-vite build",
