@@ -33,7 +33,7 @@
     "@typesafe-ai/sdk": "0.7.0",
     "electron-updater": "6.8.11",
     "kahoot.js-latest": "^1.0.9",
-    "openai": "7.71.0",
+    "openai": "7.72.0",
     "sharp": "^0.35.5"
   },
   "devDependencies": {
