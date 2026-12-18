@@ -201,8 +201,8 @@ importers:
         specifier: ^1.0.9
         version: 1.0.9
       openai:
-        specifier: 7.74.1
-        version: 7.74.1(google-auth-library@10.9.1(supports-color@7.2.0))(undici@8.14.1)(ws@8.23.2)(zod@4.6.7)
+        specifier: 7.77.0
+        version: 7.77.0(google-auth-library@10.9.1(supports-color@7.2.0))(undici@8.14.1)(ws@8.23.2)(zod@4.6.7)
       sharp:
         specifier: ^0.35.5
         version: 0.35.6(@types/node@26.6.12)
@@ -3373,8 +3373,8 @@ packages:
   oniguruma-to-es@4.3.6:
     resolution: {integrity: sha512-csuQ9x3Yr0cEIs/Zgx/OEt9iBw9vqIunAPQkx19R/fiMq2oGVTgcMqO/V3Ybqefr1TBvosI6jU539ksaBULJyA==}
 
-  openai@7.74.1:
-    resolution: {integrity: sha512-2XXU2YPPmhc9MxX6C9qmQa7WjhbTRjh3Ix1j70Etcng51iwXu3G85NT5xLgfQq+vugkn4MZd66T0kUA8cgdxFA==}
+  openai@7.77.0:
+    resolution: {integrity: sha512-+AIX9mYIEaI8aFPf7F9CMKgPUuvMYz1GknTiNb37+gXYrXy7R1eKCCKzGayFoFNnpqYIqhmMW0t2X4qI1+DDTQ==}
     engines: {node: '>=22.0.0'}
     peerDependencies:
       '@aws-sdk/credential-provider-node': '>=3.972.0 <4'
@@ -7574,7 +7574,7 @@ snapshots:
       regex: 6.1.0
       regex-recursion: 6.0.2
 
-  openai@7.74.1(google-auth-library@10.9.1(supports-color@7.2.0))(undici@8.14.1)(ws@8.23.2)(zod@4.6.7):
+  openai@7.77.0(google-auth-library@10.9.1(supports-color@7.2.0))(undici@8.14.1)(ws@8.23.2)(zod@4.6.7):
     optionalDependencies:
       google-auth-library: 10.9.1(supports-color@7.2.0)
       undici: 8.14.1
