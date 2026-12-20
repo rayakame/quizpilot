@@ -189,8 +189,8 @@ importers:
         specifier: 1.22.0
         version: 1.22.0(zod@4.6.7)
       '@google/genai':
-        specifier: 3.11.1
-        version: 3.11.1(supports-color@7.2.0)
+        specifier: 3.12.0
+        version: 3.12.0(supports-color@7.2.0)
       '@typesafe-ai/sdk':
         specifier: 0.7.0
         version: 0.7.0
@@ -989,8 +989,8 @@ packages:
   '@fontsource-variable/geist@5.3.1':
     resolution: {integrity: sha512-s87HOQJ5W0CjbcUleorSPFCZHs/P8i/a3Pl/OWU6U0LAKJAY01HuwVe2JRshu0agZCQnuf8SYDZDp0RuBWN38w==}
 
-  '@google/genai@3.11.1':
-    resolution: {integrity: sha512-IhazjUofhgDthSIZ5ngWjjplLOKUnRO4O4yN6znAfyQiVA68EvssL0igPNWeYbkSdY06KbaTdcBfSIvJaiCfjA==}
+  '@google/genai@3.12.0':
+    resolution: {integrity: sha512-q3R6b2ROsL2NBT+JJkYwGdLPgrdozU9JX7qZXBfjwKWX6M6+zLI7P37etxrbR9EIHOo9UR0+kVyrIrPUq/virg==}
     engines: {node: '>=22.0.0'}
     peerDependencies:
       '@modelcontextprotocol/sdk': ^1.25.2
@@ -5197,7 +5197,7 @@ snapshots:
 
   '@fontsource-variable/geist@5.3.1': {}
 
-  '@google/genai@3.11.1(supports-color@7.2.0)':
+  '@google/genai@3.12.0(supports-color@7.2.0)':
     dependencies:
       google-auth-library: 10.9.1(supports-color@7.2.0)
       p-retry: 4.6.2
