@@ -56,7 +56,7 @@
     "prettier-plugin-astro": "1.1.2",
     "prettier-plugin-svelte": "^4.1.1",
     "shadcn-svelte": "1.8.2",
-    "svelte": "5.61.1",
+    "svelte": "5.63.0",
     "svelte-check": "4.8.1",
     "svelte-sonner": "^1.2.1",
     "tailwind-variants": "^3.3.1",

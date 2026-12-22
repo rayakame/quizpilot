@@ -36,7 +36,7 @@
     {#if rows.length > 0}
       <div class="grid grid-cols-2 gap-2">
         {#each rows as row (row.index)}
-          {@const style = choiceStyle(round.question.type, row.index)}
+          {const style = $derived(choiceStyle(round.question.type, row.index))}
           <div class="space-y-2 rounded-lg border p-3 {row.chosen ? 'ring-primary ring-2' : ''}">
             <div class="flex items-center gap-2">
               <span

@@ -16,7 +16,7 @@
   {/if}
   <ol class="space-y-2">
     {#each rounds as round (round.question.index)}
-      {@const result = outcome(round)}
+      {const result = $derived(outcome(round))}
       <li class="rounded-lg border p-3 text-sm">
         <div class="flex items-start gap-2">
           {#if result === "right"}
