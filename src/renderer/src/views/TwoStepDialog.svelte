@@ -40,7 +40,7 @@
     </div>
     <div class="flex justify-center gap-2">
       {#each [0, 1, 2, 3] as slot (slot)}
-        {@const color = COLORS[picked[slot] ?? -1]}
+        {const color = $derived(COLORS[picked[slot] ?? -1])}
         <div
           class="flex size-10 items-center justify-center rounded-md text-white {color?.color ??
             'border border-dashed'}"
