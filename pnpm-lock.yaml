@@ -302,7 +302,7 @@ importers:
     dependencies:
       '@fontsource-variable/bricolage-grotesque':
         specifier: ^6.0.0
-        version: 6.0.1
+        version: 6.0.2
       '@fontsource-variable/geist':
         specifier: ^6.0.0
         version: 6.0.1
@@ -983,8 +983,8 @@ packages:
   '@floating-ui/utils@0.2.13':
     resolution: {integrity: sha512-5dSoJ3TQsGLtUbvINWs/cpQv8VIzMF7s3axJYsYdhE7D8CFVwT60c3RTEuXZVCmwlIp36dqaeBQ5mvy4c0A2jg==}
 
-  '@fontsource-variable/bricolage-grotesque@6.0.1':
-    resolution: {integrity: sha512-329Nr6FZzTYvsL07LhjmZIGAgT+ep3sDwHl1OAIyYPZ8HN7SAWDSIJili++NNrrNRYxFGKhnTHHq5lbvlOvYRA==}
+  '@fontsource-variable/bricolage-grotesque@6.0.2':
+    resolution: {integrity: sha512-anH/jB2zlIkEzkBE07wU9T3EwfdQudh3GYjXM2DByU2auQXc/zYytE9rl4rl8hiA/tp060EgmiDY1SodbKJQDg==}
 
   '@fontsource-variable/geist@6.0.1':
     resolution: {integrity: sha512-4/ativG71vj54y7bqfHT6PvSzTmKAIQSg8h9ESi0PeSIdCzwrlrcGW/H9P3yE9UkJ3V1ef6U5XSqrZyKzYzgYw==}
@@ -5193,7 +5193,7 @@ snapshots:
 
   '@floating-ui/utils@0.2.13': {}
 
-  '@fontsource-variable/bricolage-grotesque@6.0.1': {}
+  '@fontsource-variable/bricolage-grotesque@6.0.2': {}
 
   '@fontsource-variable/geist@6.0.1': {}
 
